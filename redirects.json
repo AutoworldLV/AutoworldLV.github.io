@@ -1,0 +1,23 @@
+{
+ "/searchused.aspx": "/searchused",
+ "/searchall.aspx": "/searchused",
+ "/searchnew.aspx": "/searchused",
+ "/paymentcalc.aspx": "/paymentcalc",
+ "/serviceappmt.aspx": "/serviceappmt",
+ "/aboutus.aspx": "/aboutus",
+ "/contactus.aspx": "/contactus",
+ "/staff.aspx": "/staff",
+ "/careers.aspx": "/careers",
+ "/testdrive.aspx": "/testdrive",
+ "/quote.aspx": "/quote",
+ "/findmycar.aspx": "/findmycar",
+ "/privacy.aspx": "/privacy",
+ "/sitemap.aspx": "/sitemap",
+ "/finance.aspx": "/financing.html",
+ "/preapproved.aspx": "/financing.html",
+ "/hours.aspx": "/hours.html",
+ "/usedspecials.html": "/specials.html",
+ "/blog.aspx": "/blog",
+ "/index.htm": "/",
+ "/default.aspx": "/"
+}
